@@ -4,13 +4,14 @@
   "description": "Servidor colaborativo para editor de diagramas",
   "main": "server.js",
   "scripts": {
-    "dev": "set HOST=localhost&& set PORT=1234&& node ./node_modules/y-websocket/bin/server.js",
-    "start": "set HOST=localhost&& set PORT=1234&& node ./node_modules/y-websocket/bin/server.js"
+    "dev": "cross-env HOST=localhost PORT=1234 node ./node_modules/y-websocket/bin/server.js",
+    "start": "cross-env HOST=0.0.0.0 node ./node_modules/y-websocket/bin/server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "cross-env": "^7.0.3",
     "ws": "8.18.0",
     "y-websocket": "1.5.4",
     "yjs": "13.6.27"
